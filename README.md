@@ -57,7 +57,7 @@ A passionate developer focused on building robust systems and end-to-end solutio
 |---|---|---|
 | [condoERP](https://github.com/Marllon-Wski/condoERP) | Sistema completo de gestão para condomínios / Full condominium management system | Python |
 | [Análise de Suicídios](https://github.com/Marllon-Wski/analise-de-dados-suicidios-) | Análise de dados do DATASUS / DATASUS data analysis with historical series | Data Analysis |
-| [Pomodoro](https://github.com/Marllon-Wski/pomodoro) | Aplicativo de produtividade / Productivity timer app | C++ |
+| [Pomodoro](https://github.com/Marllon-Wski/pomodoro) | Aplicativo de produtividade / Productivity timer app | Flutter |
 
 ---
 
